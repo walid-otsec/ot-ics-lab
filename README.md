@@ -22,29 +22,13 @@ Wireshark, TShark, Nmap, Zeek, Suricata, and UFW.
 
 ## Investigations
 
-### Case 01 — S7Comm Traffic Analysis
-
-Conducted an independent, blind analysis of a publicly available industrial network capture containing 246,137 packets.
-
-- Identified the industrial communication protocol and endpoint roles.
-- Verified 23,709 unique read requests and 23 unique write requests.
-- Correlated requests with their responses.
-- Distinguished observed protocol activity from evidence of a security incident.
-
-Source: [4SICS training capture — Netresec](https://www.netresec.com/?page=PCAP4SICS), published with permission from CS3Sthlm.
+| Case | Focus | Report |
+|---|---|---|
+| 01 — S7Comm | Blind analysis of an industrial PCAP; 246,137 packets | [Read investigation](investigations/s7comm-investigation.md) |
+| 02 — Modbus/TCP | Control-signal monitoring and simulated production interruption | [Read investigation](investigations/modbus-investigation.md) |
 
 ## Scope
 
 All experiments are performed in an isolated, authorized lab or against publicly released training datasets. This repository documents my ongoing transition from industrial maintenance and control systems to OT/ICS cybersecurity.
 
-### Case 02 — Modbus/TCP Control and Security Investigation
 
-Conducted a practical Modbus/TCP security exercise using an isolated production-line simulation with Factory I/O and OpenPLC.
-
-- Tested Modbus coil read and write operations within the controlled lab.
-- Observed how changes in coil states affected the simulated production line.
-- Captured and analyzed Modbus/TCP traffic using Wireshark.
-- Correlated write requests, PLC responses, and changes in production-line behavior.
-- Documented the incident timeline, operational impact, and recommended security controls.
-
-All experiments were conducted in an isolated, authorized training environment.
