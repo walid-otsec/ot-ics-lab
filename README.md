@@ -1,3 +1,5 @@
+![OT/ICS Lab](banner.png)
+
 # OT-ICS-Lab
 
 A personal industrial cybersecurity lab focused on OT/ICS network monitoring, security assessment, and incident investigation.
